@@ -1,18 +1,18 @@
-## Hola soy Yohalmo Daniel Cruz Perez. Bienvenido a mi Perfil de GitHub 👋
-## Soy Estudiante en proceso de ser Ingeniero en Sistemas
+# 👨‍💻 Yohalmo Daniel Cruz Pérez
 
+## 🎓 Sobre mí
+Soy estudiante de Ingeniería Informática, con una personalidad divertida, aplicada e inteligente. Me caracterizo por mantener un equilibrio entre el aprendizaje técnico y la creatividad, buscando siempre mejorar mis habilidades y enfrentar nuevos retos en el ámbito tecnológico.
 
-<!--
-**yohacrz0407/yohacrz0407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 Tecnologías y herramientas
+Tengo experiencia trabajando con:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 PHP
+- ⚙️ C#
+- 🌐 JavaScript
+- 🎮 Unreal Engine
+- 🕹️ Unity
+
+Estas tecnologías me han permitido desarrollar tanto aplicaciones como proyectos interactivos, especialmente en entornos de desarrollo web y creación de videojuegos.
+
