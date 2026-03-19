@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hola soy Yohalmo Daniel Cruz Perez. Bienvenido a mi Perfil de GitHub 👋
+## Soy Estudiante en proceso de ser Ingeniero en Sistemas
+
 
 <!--
 **yohacrz0407/yohacrz0407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
