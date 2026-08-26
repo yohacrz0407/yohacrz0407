@@ -9,6 +9,7 @@ Soy estudiante de Ingeniería Informática, con una personalidad divertida, apli
 Tengo experiencia trabajando con:
 
 - 💻 PHP
+- 💻 C++
 - ⚙️ C#
 - 🌐 JavaScript
 - 🎮 Unreal Engine
